@@ -1,0 +1,12 @@
+.v10-native-layout {position:absolute!important;inset:0!important;width:100%!important;height:100%!important;padding:0!important;background:#fff!important;overflow:hidden!important;}
+.v10-scene {position:absolute;inset:0;container-type:inline-size;overflow:hidden;background:#fff;user-select:text;}
+.v10-el {position:absolute;box-sizing:border-box;margin:0!important;}
+.v10-scene img.v10-el {max-width:none!important;object-fit:fill;}
+.v10-text {display:flex;flex-direction:column;overflow:visible;white-space:pre-wrap;word-break:normal;line-height:1.2;}
+.v10-para {position:relative;line-height:1.2!important;margin:0!important;padding:0;}
+.v10-bullet {position:absolute;left:0;}
+.v10-table {border-collapse:collapse;table-layout:fixed;line-height:1.2;}
+.v10-table td {box-sizing:border-box;vertical-align:top;border:0;padding:0;}
+/* Align browser line-box ink with the reference export's native text baseline. */
+.v10-para>span:not(.v10-bullet) {position:relative;top:.071em;}
+.v10-bullet {font-size:.76em;top:.23em;}

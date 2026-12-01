@@ -1,0 +1,157 @@
+{
+  "routes": 86,
+  "counts": {
+    "images": 89,
+    "tables": 19,
+    "connectors": 12,
+    "text": 452
+  },
+  "keyboard": "pass",
+  "textBoxesBeyondBoundingHeight": [
+    [
+      7,
+      [
+        [
+          "agent-cycle-label-5",
+          107,
+          98,
+          "Resultado,dúvida ou limite"
+        ]
+      ]
+    ],
+    [
+      44,
+      [
+        [
+          "column-body-1",
+          328,
+          300,
+          "•Informação repetida ou divergente•Inter"
+        ]
+      ]
+    ],
+    [
+      48,
+      [
+        [
+          "column-caption",
+          65,
+          40,
+          "A verificação volta ao aceite, sem depen"
+        ]
+      ]
+    ],
+    [
+      49,
+      [
+        [
+          "flow-label-1",
+          145,
+          134,
+          "Mutação proposta: permitir duplicidade"
+        ],
+        [
+          "flow-label-3",
+          145,
+          134,
+          "Revisão: asserções, aceite e lacunas"
+        ]
+      ]
+    ],
+    [
+      53,
+      [
+        [
+          "flow-label-0",
+          145,
+          134,
+          "Mais propostas chegam ao fluxo"
+        ],
+        [
+          "flow-label-3",
+          145,
+          134,
+          "A análise considera o tempo até a entreg"
+        ]
+      ]
+    ],
+    [
+      54,
+      [
+        [
+          "column-title-0",
+          91,
+          82,
+          "Sinal da execução ou do serviço"
+        ],
+        [
+          "column-body-1",
+          353,
+          300,
+          "•Nova tarefa de correção ou investigação"
+        ]
+      ]
+    ],
+    [
+      64,
+      [
+        [
+          "column-title-1",
+          91,
+          82,
+          "Efeitos a tratar separadamente"
+        ]
+      ]
+    ],
+    [
+      73,
+      [
+        [
+          "value-body-1",
+          142,
+          133,
+          "Fluxo e recuperaçãoFalhas e retrabalho"
+        ],
+        [
+          "value-body-2",
+          142,
+          133,
+          "ProdutividadeDevEx e experiênciado usuár"
+        ]
+      ]
+    ],
+    [
+      75,
+      [
+        [
+          "body",
+          292,
+          285,
+          "•Aprendizagem, verificação e adaptação•C"
+        ]
+      ]
+    ],
+    [
+      78,
+      [
+        [
+          "flow-label-3",
+          145,
+          134,
+          "Nova execução avaliada e compartilhada"
+        ]
+      ]
+    ],
+    [
+      81,
+      [
+        [
+          "essential-caveat",
+          55,
+          43,
+          "Experiência de trabalho e desempenho de "
+        ]
+      ]
+    ]
+  ]
+}

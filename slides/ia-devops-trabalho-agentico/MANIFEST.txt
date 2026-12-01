@@ -1,0 +1,7 @@
+Package: devops-agentico-slidev-86-dora-opening-references.zip
+Source commit: 82be452
+Logical branch: improve/dora-opening-references
+Slides: 86 total (78 main + 8 consultation)
+Contents: Slidev source, public native assets, layouts, package.json, package-lock.json, QA script and handoff references
+Excluded: node_modules, dist, caches, credentials and private environment files
+Note: The original native presentation and prior preview were not modified.
